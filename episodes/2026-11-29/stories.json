@@ -1,0 +1,22 @@
+[
+  {"headline": "A new wave of cyberattacks hits the U.S. Air Force Cloud One platform and U.S. intelligence agencies after Black October",
+   "keywords": ["Cloud One", "Air Force", "Black October", "CIA", "National Geospatial-Intelligence Agency", "FinCEN", "FIFA", "Expedia", "Department for Work and Pensions"],
+   "urls": ["https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/"]},
+  {"headline": "Update: Jensen Huang faces closed-door House interview December 1 and a Senate Banking hearing as Nvidia's 25 million dollar ballroom gift comes to light",
+   "keywords": ["Jensen Huang", "Nvidia", "Senate Banking Committee", "Tim Scott", "Howard Lutnick", "Tim Teter", "Chuck Schumer", "White House ballroom"],
+   "urls": ["https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/"],
+   "follow_up_of": "2026-11-24#1",
+   "new_fact": "Fortune reported on November 28 that Huang will sit for a closed-door House interview on December 1, followed by a public Senate Banking hearing on December 3, and that Nvidia gave 25 million dollars to the White House ballroom project."},
+  {"headline": "Anthropic's culture clash after its IPO: the Center for AI Safety's MisAnthropic Statement and a split with the AI safety movement",
+   "keywords": ["Anthropic", "Center for AI Safety", "MisAnthropic Statement", "Dan Hendrycks", "Steven Adler", "Jacob Coxon", "METR", "Sam McCandlish", "Long-Term Benefit Trust"],
+   "urls": ["https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/"]},
+  {"headline": "Target, Best Buy and Kohl's book 387 million dollars in tariff refunds as Warren asks the FTC to investigate",
+   "keywords": ["Target", "Best Buy", "Kohl's", "IEEPA", "Customs and Border Protection", "Elizabeth Warren", "Federal Trade Commission", "Court of International Trade"],
+   "urls": ["https://fortune.com/2026/11/27/tariff-refunds-target-best-buy-kohls-shoppers/"]},
+  {"headline": "Black Friday tests AI shopping agents: Visa finds agents got it right 57 percent of the time and few shoppers trust them with payments",
+   "keywords": ["Visa", "Black Friday", "Morning Consult", "American Express", "Anna Marrs", "Kearney", "Sparky", "Magic Apron"],
+   "urls": ["https://fortune.com/2026/11/27/black-friday-ai-agentic-shopping-consumer-trust/"]},
+  {"headline": "Siemens Americas automation chief Ujjwal Kumar calls Silicon Valley's AI jobs story toxic and counts 30,000 new industrial projects",
+   "keywords": ["Siemens", "Ujjwal Kumar", "SuperComputing2026", "Fort Worth", "Careers Electric", "Foundry School", "Teradyne Robotics"],
+   "urls": ["https://fortune.com/2026/11/28/siemens-ujjwal-kumar-silicon-valley-ai-jobs-toxic-greenfield-data-centers-factories/"]}
+]

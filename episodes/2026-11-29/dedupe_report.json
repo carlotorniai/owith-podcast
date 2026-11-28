@@ -1,0 +1,48 @@
+{
+  "target_date": "2026-11-29",
+  "window_days": 7,
+  "ledger_stories": 36,
+  "results": [
+    {
+      "n": 1,
+      "headline": "A new wave of cyberattacks hits the U.S. Air Force Cloud One platform and U.S. intelligence agencies after Black October",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Update: Jensen Huang faces closed-door House interview December 1 and a Senate Banking hearing as Nvidia's 25 million dollar ballroom gift comes to light",
+      "verdict": "FOLLOWUP",
+      "hits": [
+        {
+          "level": "FOLLOWUP",
+          "why": "declared follow up of 2026-11-24#1 with new fact"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Anthropic's culture clash after its IPO: the Center for AI Safety's MisAnthropic Statement and a split with the AI safety movement",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Target, Best Buy and Kohl's book 387 million dollars in tariff refunds as Warren asks the FTC to investigate",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Black Friday tests AI shopping agents: Visa finds agents got it right 57 percent of the time and few shoppers trust them with payments",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Siemens Americas automation chief Ujjwal Kumar calls Silicon Valley's AI jobs story toxic and counts 30,000 new industrial projects",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
