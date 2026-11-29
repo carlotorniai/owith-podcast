@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-11-30",
+  "window_days": 7,
+  "ledger_stories": 36,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Google pauses data center construction in Farciennes, Belgium, and Botetourt County, Virginia, in the same week as regulators and a judge halt work",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Leopold Aschenbrenner, whose Situational Awareness fund lost about 30 billion dollars in July, tells his sisters to study the classics as agent swarms take white collar work",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Fei-Fei Li, now AMD chief scientist, tells Walter Isaacson that militaries will use AI, reversing her 2018 stance on weaponized AI",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Fortune commentary: China's deep bench of AI labs, from DeepSeek to Meituan's LongCat, is harder to beat than any single rival",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Washington Post: classified Pentagon report says Iran used Starlink to command forces and run drone attacks; SpaceX calls it patently false",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Companies from SpaceX to Jersey Mike's reserve more IPO shares for retail investors as Robinhood wins allocations",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
