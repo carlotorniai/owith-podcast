@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-01",
+  "window_days": 7,
+  "ledger_stories": 36,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Anthropic delays training of its next frontier model by at least six weeks to tighten weight security and alignment; Dario Amodei proposes a waiting period on recursive self-improvement",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Bankrupt Character.AI plans to auction chats from 21 million U.S. accounts, 2.1 million of them minors, as 42 attorneys general oppose the sale to Smirks and Pangs",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Moody's economist Mark Zandi warns AI revenues of about 660 billion dollars by 2030 will fall short of the 780 billion investors need",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Targa Resources agrees to buy Permian pipeline operator Kinetik in a deal valued at about 13.3 billion dollars, betting on gas demand from data centers and exports",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Humanoid robot startups draw nearly 12 billion dollars in 2026 per Dealroom, but Dexory's founders say physical AI lacks training data",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Venture firm Chemistry raises a 500 million dollar second fund for physical AI, robotics and drug discovery",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
