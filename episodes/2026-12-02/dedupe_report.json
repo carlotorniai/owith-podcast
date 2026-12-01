@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-02",
+  "window_days": 7,
+  "ledger_stories": 36,
+  "results": [
+    {
+      "n": 1,
+      "headline": "After Elon Musk spreads a rumor that an AI lab broke RSA encryption, Anthropic publishes papers showing unreleased Claude models found a theoretical quantum attack on lattice cryptography",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "U.S. goods imports hit a record 365 billion dollars in October as AI hardware imports widen the trade deficit despite Trump's tariffs",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "SpaceX and Tesla special committees negotiate an all stock merger worth about 3.8 trillion dollars as governance experts expect lawsuits",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "OpenAI's PORTS-Pike data center campus in Ohio would fill 417 streams and 16 wetlands, per the Ohio EPA",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "AWS launches Greenlight, an automated reasoning service that checks every AI agent action against rules written in plain language",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Eon raises 250 million dollars at a 7 billion dollar valuation to let companies roll back damage done by AI agents",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
