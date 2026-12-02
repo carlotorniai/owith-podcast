@@ -1,0 +1,114 @@
+[
+ {
+  "headline": "Congress passes the Bipartisan American Affordability and Jobs Act, a permitting overhaul for power lines, pipelines and data center energy, sending it to Trump",
+  "keywords": [
+   "BAAJA",
+   "Bipartisan American Affordability and Jobs Act",
+   "Rhodium Group",
+   "Jared Golden",
+   "Earthjustice",
+   "Business Roundtable",
+   "Mike Lee",
+   "Sheldon Whitehouse",
+   "Data Center Community Assistance Program"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/01/congress-approves-baaja-milestone-legislation-super-charge-data-centers-renewables-fossil-fuels/"
+  ]
+ },
+ {
+  "headline": "Amazon releases Ergo, a 1.1 trillion parameter open weight model, and a new inference Trainium system at re:Invent",
+  "keywords": [
+   "Ergo",
+   "Trainium",
+   "Matt Garman",
+   "Peter DeSantis",
+   "Jeff Bezos",
+   "Forrester",
+   "Mike Gualtieri",
+   "Moor Insights"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/02/why-amazon-isnt-done-with-ai-models-yet/"
+  ]
+ },
+ {
+  "headline": "OpenAI opens its Dots agentic assistant to 20 dollar Plus subscribers and Europe, citing GPT-6.2 Sol efficiency, to compete with Meta's Muse",
+  "keywords": [
+   "Dots",
+   "ChatGPT Plus",
+   "GPT-6.2 Sol",
+   "LifeVal",
+   "Samir Ahmed",
+   "Adam Fry",
+   "Instinct",
+   "European Economic Area"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/02/openai-makes-compute-heavy-dots-available-for-lower-subscription-tier-citing-improved-efficiency/"
+  ]
+ },
+ {
+  "headline": "Update: Nvidia CFO Colette Kress addresses the leadership turmoil and SEC probe as Nvidia creates chief compliance and security officer roles",
+  "keywords": [
+   "Colette Kress",
+   "Nvidia",
+   "UBS Global Technology and AI Conference",
+   "SEC",
+   "chief compliance officer",
+   "Megaspeed",
+   "Alice Huang",
+   "10-Q"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/01/nvidia-cfo-colette-kress-speaks-up-about-recent-leadership-tumult-a-very-interesting-couple-of-weeks/"
+  ],
+  "follow_up_of": "2026-11-29#2",
+  "new_fact": "On November 30 Nvidia announced a chief compliance officer, chief security officer and VP of global intelligence, and on December 1 CFO Colette Kress said the company expects to meet its December 4 10-Q deadline amid an SEC probe."
+ },
+ {
+  "headline": "EU AI Act: ban on AI generated non-consensual intimate imagery and child abuse material and Article 50 marking transition take effect December 2 under the AI Omnibus",
+  "keywords": [
+   "EU AI Act",
+   "AI Omnibus",
+   "Article 50",
+   "Annex III",
+   "Future of Privacy Forum",
+   "European Parliament",
+   "Official Journal"
+  ],
+  "urls": [
+   "https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus"
+  ]
+ },
+ {
+  "headline": "Paris startup OOAK says it tops 100 million dollars in annualized revenue licensing workplace data to train AI agents",
+  "keywords": [
+   "OOAK",
+   "Pierre-Louis Vouteau",
+   "Gregoire Lamy",
+   "Thomas Aubry",
+   "Y Combinator",
+   "Paul Graham",
+   "Charlie Songhurst",
+   "Visely"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/01/exclusive-paris-startup-ooak-says-it-tops-100m-in-annualized-revenue-teaching-ai-how-offices-work/"
+  ]
+ },
+ {
+  "headline": "Kai-Fu Lee says his 2019 forecast that AI would displace 40 percent of jobs is now a very conservative estimate",
+  "keywords": [
+   "Kai-Fu Lee",
+   "Sinovation Ventures",
+   "01.AI",
+   "Brainstorm Tech International",
+   "Macau",
+   "McKinsey Global Institute"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/02/kai-fu-lee-ai-take-more-than-40-percent-of-jobs/"
+  ]
+ }
+]

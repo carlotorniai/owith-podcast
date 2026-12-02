@@ -1,0 +1,49 @@
+{
+  "target_date": "2026-12-03",
+  "window_days": 7,
+  "ledger_stories": 36,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Congress passes the Bipartisan American Affordability and Jobs Act, a permitting overhaul for power lines, pipelines and data center energy, sending it to Trump",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Amazon releases Ergo, a 1.1 trillion parameter open weight model, and a new inference Trainium system at re:Invent",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "OpenAI opens its Dots agentic assistant to 20 dollar Plus subscribers and Europe, citing GPT-6.2 Sol efficiency, to compete with Meta's Muse",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Update: Nvidia CFO Colette Kress addresses the leadership turmoil and SEC probe as Nvidia creates chief compliance and security officer roles",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "EU AI Act: ban on AI generated non-consensual intimate imagery and child abuse material and Article 50 marking transition take effect December 2 under the AI Omnibus",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Paris startup OOAK says it tops 100 million dollars in annualized revenue licensing workplace data to train AI agents",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 7,
+      "headline": "Kai-Fu Lee says his 2019 forecast that AI would displace 40 percent of jobs is now a very conservative estimate",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
