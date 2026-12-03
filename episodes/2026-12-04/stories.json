@@ -1,0 +1,110 @@
+[
+ {
+  "headline": "Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Oracle and Cloudflare urge a fast move to post quantum cryptography after a joint NSA, CISA and ONCD advisory",
+  "keywords": [
+   "post-quantum cryptography",
+   "NSA",
+   "CISA",
+   "Office of the National Cyber Director",
+   "Cloudflare",
+   "Matthew Prince",
+   "Oracle",
+   "RSA"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/"
+  ]
+ },
+ {
+  "headline": "Update: Jensen Huang tells the Senate Banking Committee that Nvidia chips are being smuggled into China, as senators weigh subpoenas for Nvidia's board",
+  "keywords": [
+   "Senate Banking Committee",
+   "Megaspeed",
+   "Alice Huang",
+   "Tim Scott",
+   "Pete Ricketts",
+   "Bernie Moreno",
+   "Howard Lutnick",
+   "Alibaba"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/03/jensen-huang-senate-hearing-biggest-revelations-nvidia-alice-huang/"
+  ],
+  "follow_up_of": "2026-11-29#2",
+  "new_fact": "On December 3 Huang testified publicly before the Senate Banking Committee, conceded that computers with Nvidia chips are smuggled into China, and senators discussed subpoenas for Nvidia's board; Lutnick is due before the committee on December 17.",
+  "review_note": "The December 3 story covered CFO Colette Kress's remarks at a UBS conference and new compliance roles; this is Huang's own public Senate testimony on December 3, a separate later event."
+ },
+ {
+  "headline": "Bernie Sanders declares AI a national emergency on the Senate floor and plans to reintroduce the Ban Artificial Superintelligence Act in January",
+  "keywords": [
+   "Bernie Sanders",
+   "Ban Artificial Superintelligence Act",
+   "Greg Casar",
+   "National Emergencies Act",
+   "HELP Committee",
+   "Robert Garcia",
+   "Jim Himes"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/02/bernie-sanders-declared-ai-a-national-emergency-preview-of-what-democrats-plan-for-2027/"
+  ]
+ },
+ {
+  "headline": "Parents in eight states file a class action in the Eastern District of Texas accusing Google of forcing Gemini and AI Mode into schools",
+  "keywords": [
+   "Google",
+   "Gemini",
+   "AI Mode",
+   "AI Overview",
+   "Eastern District of Texas",
+   "Kamar Samuels",
+   "Schools Beyond Screens"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/02/parents-suing-google-class-action-lawsuit-ai-tools-search-feature/"
+  ]
+ },
+ {
+  "headline": "Satya Nadella holds up Microsoft's 11 developer Cowork team as the template for a company of 223,000 and will not rule out AI driven layoffs",
+  "keywords": [
+   "Microsoft",
+   "Satya Nadella",
+   "Cowork",
+   "Voluntary Exit Offer",
+   "Amy Coleman",
+   "Gergely Orosz",
+   "Amy Hood"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/02/satya-nadella-microsoft-buyouts-60000-employees-ai/"
+  ]
+ },
+ {
+  "headline": "Snowflake names Brad Floering CFO and raises its product revenue forecast to 6.23 billion dollars on 45 percent growth",
+  "keywords": [
+   "Snowflake",
+   "Brad Floering",
+   "Brian Robins",
+   "Sridhar Ramaswamy",
+   "Azure",
+   "Stitch Labs"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/03/snowflake-names-new-cfo-while-boosting-forecast-on-45-revenue-growth/"
+  ]
+ },
+ {
+  "headline": "Roger Healthcare raises a 30 million dollar Series A led by M13 for AI that cuts home health nurses' paperwork",
+  "keywords": [
+   "Roger Healthcare",
+   "M13",
+   "SignalFire",
+   "Yusef Iskandar",
+   "Morgan Blumberg",
+   "Berkeley SkyDeck"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates/"
+  ]
+ }
+]

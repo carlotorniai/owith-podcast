@@ -1,0 +1,58 @@
+{
+  "target_date": "2026-12-04",
+  "window_days": 7,
+  "ledger_stories": 37,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Amazon, Apple, Google, Microsoft, OpenAI, Anthropic, Oracle and Cloudflare urge a fast move to post quantum cryptography after a joint NSA, CISA and ONCD advisory",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Update: Jensen Huang tells the Senate Banking Committee that Nvidia chips are being smuggled into China, as senators weigh subpoenas for Nvidia's board",
+      "verdict": "REVIEWED",
+      "hits": [
+        {
+          "level": "REVIEW",
+          "why": "partial overlap with 2026-12-03#4 ('Update: Nvidia CFO Colette Kress addresses the leadership turmoil and SEC probe as Nvidia creates chief compliance and security officer roles'); shared ['alice huang', 'megaspeed']"
+        },
+        {
+          "level": "FOLLOWUP",
+          "why": "declared follow up of 2026-11-29#2 with new fact"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Bernie Sanders declares AI a national emergency on the Senate floor and plans to reintroduce the Ban Artificial Superintelligence Act in January",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Parents in eight states file a class action in the Eastern District of Texas accusing Google of forcing Gemini and AI Mode into schools",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Satya Nadella holds up Microsoft's 11 developer Cowork team as the template for a company of 223,000 and will not rule out AI driven layoffs",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Snowflake names Brad Floering CFO and raises its product revenue forecast to 6.23 billion dollars on 45 percent growth",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 7,
+      "headline": "Roger Healthcare raises a 30 million dollar Series A led by M13 for AI that cuts home health nurses' paperwork",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
