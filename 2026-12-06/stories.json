@@ -1,0 +1,98 @@
+[
+ {
+  "headline": "OpenAI's revenue run rate stalls near 50 billion dollars after GPT-6.2's weak debut, about 20 percent below internal targets, per the Wall Street Journal",
+  "keywords": [
+   "OpenAI",
+   "GPT-6.2",
+   "Wall Street Journal",
+   "Neon",
+   "OpenRouter",
+   "CoreWeave",
+   "Daybreak",
+   "Emily Forlini"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/"
+  ]
+ },
+ {
+  "headline": "Update: Nvidia discloses an investigation of former sales chief Jay Puri, material weaknesses in internal controls and a late 10-Q",
+  "keywords": [
+   "Jay Puri",
+   "Ajay Puri",
+   "Super Micro Computer",
+   "Cenly Chen",
+   "ChronoScale",
+   "PricewaterhouseCoopers",
+   "Speak Up Hotline",
+   "Form 10-Q"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/"
+  ],
+  "follow_up_of": "2026-12-04#2",
+  "new_fact": "On Friday December 4, after that episode, Nvidia filed with the SEC that it is investigating former executive vice president Jay Puri, that investors should no longer rely on its internal control conclusions, and that its 10-Q will be filed late."
+ },
+ {
+  "headline": "Goldman Sachs AI Adoption Tracker counts 208,000 AI-attributed layoffs against 319,000 data center construction jobs as November payrolls fall",
+  "keywords": [
+   "Goldman Sachs",
+   "AI Adoption Tracker",
+   "Sarah Dong",
+   "Joseph Briggs",
+   "Challenger, Gray & Christmas",
+   "Capital Economics",
+   "Ariane Curtis",
+   "Business Trends and Outlook Survey"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/04/goldman-sachs-ai-layoffs-data-center-construction-jobs-adoption-tracker/"
+  ]
+ },
+ {
+  "headline": "Equable Institute: U.S. public pensions hold up to 707 billion dollars in AI stocks, with Nvidia their largest single AI holding",
+  "keywords": [
+   "Equable Institute",
+   "Anthony Randazzo",
+   "CalPERS",
+   "Reason Foundation",
+   "public pensions",
+   "unfunded liabilities"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/05/public-pensions-nvidia-ai-stock-exposure-equable/"
+  ]
+ },
+ {
+  "headline": "Hacked supermarket freezers in France and seven other European countries expose risk to the U.S. cold chain, as Danfoss controllers sit at the center",
+  "keywords": [
+   "Danfoss",
+   "Coopérative U",
+   "Dominique Schelcher",
+   "Roland Lescure",
+   "French Blood Establishment",
+   "Coolworld",
+   "Copeland",
+   "Countershift",
+   "commissaries"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/05/freezer-hacks-europe-danfoss-us-cold-chain-risk/"
+  ]
+ },
+ {
+  "headline": "OMFIF survey: over 70 percent of central banks call a 24 hour outage at their largest payment provider a critical threat, and few have offline fallbacks",
+  "keywords": [
+   "OMFIF",
+   "Giesecke+Devrient",
+   "Digital Monetary Institute",
+   "European Systemic Risk Board",
+   "European Central Bank",
+   "BridgePay",
+   "offline payments"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/05/central-banks-cyberattacks-payments-paychecks/"
+  ]
+ }
+]
