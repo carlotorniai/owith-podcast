@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-06",
+  "window_days": 7,
+  "ledger_stories": 38,
+  "results": [
+    {
+      "n": 1,
+      "headline": "OpenAI's revenue run rate stalls near 50 billion dollars after GPT-6.2's weak debut, about 20 percent below internal targets, per the Wall Street Journal",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Update: Nvidia discloses an investigation of former sales chief Jay Puri, material weaknesses in internal controls and a late 10-Q",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Goldman Sachs AI Adoption Tracker counts 208,000 AI-attributed layoffs against 319,000 data center construction jobs as November payrolls fall",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Equable Institute: U.S. public pensions hold up to 707 billion dollars in AI stocks, with Nvidia their largest single AI holding",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Hacked supermarket freezers in France and seven other European countries expose risk to the U.S. cold chain, as Danfoss controllers sit at the center",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "OMFIF survey: over 70 percent of central banks call a 24 hour outage at their largest payment provider a critical threat, and few have offline fallbacks",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
