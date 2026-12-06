@@ -1,0 +1,52 @@
+{
+  "target_date": "2026-12-07",
+  "window_days": 7,
+  "ledger_stories": 38,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Harvard Business School study: only 2.9 percent of Americans pay for generative AI, and OpenAI, Anthropic, Google and xAI keep 20 to 45 percent of subscribers a year",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Update: House transcript shows Jensen Huang said I do not recall 138 times, and Attorney General Todd Blanche says charges remain possible despite Trump's exoneration claim",
+      "verdict": "REVIEWED",
+      "hits": [
+        {
+          "level": "FOLLOWUP",
+          "why": "declared follow up of 2026-12-04#2 with new fact"
+        },
+        {
+          "level": "REVIEW",
+          "why": "partial overlap with 2026-12-03#4 ('Update: Nvidia CFO Colette Kress addresses the leadership turmoil and SEC probe as Nvidia creates chief compliance and security officer roles'); shared ['alice huang', 'megaspeed']"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "JPMorganChase Institute: small businesses that pay for AI every month earn about 47,000 dollars more in the first year, but firms eight years or older see no significant gain",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Gwynne Shotwell says SpaceX tradespeople at Terafab and its data centers out-earn starting engineers, as Jamie Dimon warns defense contractors lack welders",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Next-generation geothermal faces a 2027 tipping point as Fervo builds 400 megawatts for Google and Sage Geosystems readies Blue Mountain toward a Meta deal",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Chase blames a software bug for its November 16 outage and Wells Fargo goes down December 2, but neither bank offers automatic refunds of overdraft fees",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}

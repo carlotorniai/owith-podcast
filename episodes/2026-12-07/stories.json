@@ -1,0 +1,102 @@
+[
+ {
+  "headline": "Harvard Business School study: only 2.9 percent of Americans pay for generative AI, and OpenAI, Anthropic, Google and xAI keep 20 to 45 percent of subscribers a year",
+  "keywords": [
+   "Harvard Business School",
+   "Mark Egan",
+   "Competition in Generative AI",
+   "Yumei Dou",
+   "InAI Capital",
+   "StatCounter",
+   "SaaS Capital",
+   "xAI"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/"
+  ]
+ },
+ {
+  "headline": "Update: House transcript shows Jensen Huang said I do not recall 138 times, and Attorney General Todd Blanche says charges remain possible despite Trump's exoneration claim",
+  "keywords": [
+   "Jensen Huang",
+   "Todd Blanche",
+   "Brian Mast",
+   "House Foreign Affairs Committee",
+   "Face the Nation",
+   "Margaret Brennan",
+   "Megaspeed",
+   "Alice Huang"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/05/jensen-huang-memory-disorder-congress-hearing-nvidia-spy-scandal-affair/",
+   "https://fortune.com/2026/12/06/attorney-general-todd-blanche-nvidia-jensen-huang-china-spy-scandal-charges-criminal-evidence/"
+  ],
+  "follow_up_of": "2026-12-04#2",
+  "new_fact": "On December 4 the House Foreign Affairs and China Select committees released the redacted transcript of Huang's December 1 closed-door testimony, and on December 6 Attorney General Todd Blanche said on Face the Nation that the Justice Department has no evidence of a crime by Huang now but could charge him if evidence emerges.",
+  "review_note": "The December 3 story covered CFO Colette Kress and new compliance roles; this follow up reports the House transcript released December 4 and Attorney General Blanche's December 6 remarks, events after both earlier episodes."
+ },
+ {
+  "headline": "JPMorganChase Institute: small businesses that pay for AI every month earn about 47,000 dollars more in the first year, but firms eight years or older see no significant gain",
+  "keywords": [
+   "JPMorganChase Institute",
+   "Chi Mac",
+   "Scaling up",
+   "Erik Brynjolfsson",
+   "productivity J-curve",
+   "Paul David",
+   "MIT NANDA",
+   "Stripe"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/06/small-business-ai-revenue-jpmorganchase-institute-older-firms/"
+  ]
+ },
+ {
+  "headline": "Gwynne Shotwell says SpaceX tradespeople at Terafab and its data centers out-earn starting engineers, as Jamie Dimon warns defense contractors lack welders",
+  "keywords": [
+   "Gwynne Shotwell",
+   "SpaceX",
+   "Terafab",
+   "Reagan National Defense Forum",
+   "Jamie Dimon",
+   "Jim Farley",
+   "JLL",
+   "Memphis"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/05/welders-vs-rocket-scientists-spacex-skilled-trades-workers-pay-starting-engineers-labor-shortage/"
+  ]
+ },
+ {
+  "headline": "Next-generation geothermal faces a 2027 tipping point as Fervo builds 400 megawatts for Google and Sage Geosystems readies Blue Mountain toward a Meta deal",
+  "keywords": [
+   "Fervo Energy",
+   "Cape Station",
+   "Sage Geosystems",
+   "Cindy Taff",
+   "Ormat",
+   "Blue Mountain",
+   "Doron Blachar",
+   "enhanced geothermal"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/05/viability-next-gen-geothermal-unclear-tipping-point-2027/"
+  ]
+ },
+ {
+  "headline": "Chase blames a software bug for its November 16 outage and Wells Fargo goes down December 2, but neither bank offers automatic refunds of overdraft fees",
+  "keywords": [
+   "JPMorgan Chase",
+   "Wells Fargo",
+   "Joe Evangelisti",
+   "Zelle",
+   "Early Warning Services",
+   "Regulation E",
+   "CFPB",
+   "Downdetector"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/06/chase-wells-fargo-outage-fee-refunds/"
+  ]
+ }
+]
