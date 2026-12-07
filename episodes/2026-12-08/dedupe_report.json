@@ -1,0 +1,59 @@
+{
+  "target_date": "2026-12-08",
+  "window_days": 7,
+  "ledger_stories": 38,
+  "results": [
+    {
+      "n": 1,
+      "headline": "NSA explores requiring government approval, security clearances and a first look at findings for AI companies doing cryptography work, per Reuters",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Update: Tesla and SpaceX end their all stock merger talks after special committees fail to agree on valuation; Tesla shares fall more than 11 percent",
+      "verdict": "FOLLOWUP",
+      "hits": [
+        {
+          "level": "FOLLOWUP",
+          "why": "declared follow up of 2026-12-02#3 with new fact"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "MI6 chief Blaise Metreweli calls for AI crisis hotlines with China and pre-release testing of frontier models at the Doha Forum",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Bitcoin Security Consortium of Coinbase, BlackRock, Fidelity and six others pledges to back quantum resistant signatures as bitcoin rebounds to about 47,700 dollars",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Bill Gates expects a major cyber event every week, while Jamie Dimon likens paying AI firms for cyber defense to buying a fire extinguisher from arsonists",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "RBC: a 2 trillion dollar federal deficit, alongside the AI build out, is stimulating a U.S. economy growing 4.3 percent",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 7,
+      "headline": "Satya Nadella's essay The Two Frontiers of Intelligence asks how much intelligence a task is worth and urges routing by difficulty",
+      "verdict": "REVIEWED",
+      "hits": [
+        {
+          "level": "REVIEW",
+          "why": "partial overlap with 2026-12-04#5 (\"Satya Nadella holds up Microsoft's 11 developer Cowork team as the template for a company of 223,000 and will not rule out AI driven layoffs\"); shared ['microsoft', 'satya nadella']"
+        }
+      ]
+    }
+  ]
+}

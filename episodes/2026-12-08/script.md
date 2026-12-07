@@ -1,0 +1,23 @@
+# NSA Eyes AI Code Breaking, Tesla and SpaceX Call Off Merger | OWITH Daily
+
+Good morning from OWITH.ai, the briefing that gives you only what's important to hear in AI and tech. It's Tuesday, December 8.
+
+Today, the National Security Agency eyes control over AI code breaking research, and the Tesla and SpaceX merger is off.
+
+We start in Washington. Fortune, citing a Reuters report from Sunday, says the National Security Agency is exploring whether American AI companies should need government approval to use their models for cryptography work. Ideas include security clearances for researchers who use AI to break codes, and a first look for the agency at significant findings. OpenAI, Anthropic and Google have already paused that work at the agency's request. Why it matters: frontier research could move under national security rules, even though, as security expert Christopher Soghoian told Reuters, there is no way to maintain a monopoly over math.
+
+An update on the story we covered on Wednesday. Tesla and SpaceX have ended talks on an all stock merger that Fortune values at about three and a half trillion dollars. Tesla's SEC filing says the special committees could not agree on terms, including valuation, and both have been dissolved. Tesla shares fell more than eleven percent on Monday morning. Tesla stock had climbed after the talks were confirmed in October while SpaceX slipped, which made an all stock price hard to settle. Why it matters: Tesla investors must now value the company on its own plan, built around the Cybercab robotaxi.
+
+Britain's MI6 chief, Blaise Metreweli, used a speech at the Doha Forum on Saturday to call for AI crisis hotlines and incident reporting with China. Fortune reports she warned that "we may face unprecedented danger" as autonomous tools spread, and that MI6 considers recursive self improvement, AI helping to build better AI, imminent. She wants independent testing of the most advanced models before release, since open weight models cannot be recalled. Why it matters: one of the West's top spy agencies now wants direct crisis channels with a rival power over frontier AI.
+
+The quantum scare is also moving markets. Nine firms calling themselves the Bitcoin Security Consortium, including Coinbase, BlackRock and Fidelity, pledged on Monday to help fund and test quantum resistant signatures for bitcoin. Fortune says it could not verify the statement. Bitcoin rose about three percent to roughly forty seven thousand seven hundred dollars, and it is still down thirty seven percent over the past month, according to CoinGecko. The fear is that a powerful quantum computer could derive a private key from a public one. Why it matters: the largest custodians are now paying to harden the network before that day comes.
+
+Two veterans of business are sounding cyber alarms too. At the Axios AI Plus Summit last week, Bill Gates said he would be stunned if any week in the coming years passed without a significant cyber event, and he linked the risk to bad actors using advanced models. Jamie Dimon of JPMorgan Chase said last month, according to the Financial Times, that paying AI firms to defend against hacks is like "buying a fire extinguisher from the arsonists." Why it matters: banks are coming to depend for defense on the same frontier labs whose models raise their risk.
+
+On the economy, Fortune argues that AI explains only part of America's strong growth. The Atlanta Fed's GDPNow estimates third quarter growth at four point three percent. AI accounts for roughly half of growth. RBC points to a second engine: a federal deficit of two trillion dollars in fiscal twenty twenty six, near six percent of GDP with unemployment around four percent, which it calls unprecedented outside wars or crises. Why it matters: Research Affiliates argues deficits are the main driver of corporate profits, so smaller deficits could hit earnings and valuations, AI boom or not.
+
+Finally, Satya Nadella published an essay on LinkedIn on Sunday titled The Two Frontiers of Intelligence. The first frontier is what AI can do. The second is what it achieves and at what cost. His test for business is how much intelligence a task is worth. He urges companies to define outcomes, route work by difficulty, and check whether they can swap models for equal quality at lower cost. Fortune notes that Microsoft sells tools that make such switching easier. Why it matters: as token bills grow, the edge goes to companies that match the model to the job.
+
+The thread today is control: spy agencies, investors and chief executives are all deciding who governs powerful AI and what it is worth.
+
+That's it for today. Thanks for listening to OWITH.ai. See you tomorrow.

@@ -1,0 +1,109 @@
+[
+ {
+  "headline": "NSA explores requiring government approval, security clearances and a first look at findings for AI companies doing cryptography work, per Reuters",
+  "keywords": [
+   "National Security Agency",
+   "Reuters",
+   "Christopher Soghoian",
+   "code-breaking",
+   "security clearances",
+   "OpenAI",
+   "Anthropic"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/07/nsa-looks-to-tighten-grip-ai-companies-research/"
+  ]
+ },
+ {
+  "headline": "Update: Tesla and SpaceX end their all stock merger talks after special committees fail to agree on valuation; Tesla shares fall more than 11 percent",
+  "keywords": [
+   "Tesla",
+   "SpaceX",
+   "Brandon Ehrhart",
+   "Dan Ives",
+   "Yorkville Ives",
+   "Cybercab",
+   "special committees"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/07/elon-musk-tesla-spacex-3-6-trillion-merger-talks-collapse-valuation-disagreement-shareholder-approval-dan-ives-ai-business-empire/"
+  ],
+  "follow_up_of": "2026-12-02#3",
+  "new_fact": "On December 7, 2026 Tesla and SpaceX disclosed in SEC filings that merger talks ended and both special committees were dissolved."
+ },
+ {
+  "headline": "MI6 chief Blaise Metreweli calls for AI crisis hotlines with China and pre-release testing of frontier models at the Doha Forum",
+  "keywords": [
+   "MI6",
+   "Blaise Metreweli",
+   "Doha Forum",
+   "China",
+   "G20",
+   "AI for Good",
+   "Qwen"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/07/mi6-chief-metreweli-ai-crisis-hotlines-china/"
+  ]
+ },
+ {
+  "headline": "Bitcoin Security Consortium of Coinbase, BlackRock, Fidelity and six others pledges to back quantum resistant signatures as bitcoin rebounds to about 47,700 dollars",
+  "keywords": [
+   "Bitcoin Security Consortium",
+   "Coinbase",
+   "BlackRock",
+   "Fidelity",
+   "Brian Armstrong",
+   "Binance",
+   "CoinGecko",
+   "Blockstream"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/"
+  ]
+ },
+ {
+  "headline": "Bill Gates expects a major cyber event every week, while Jamie Dimon likens paying AI firms for cyber defense to buying a fire extinguisher from arsonists",
+  "keywords": [
+   "Bill Gates",
+   "Jamie Dimon",
+   "Axios AI+ Summit",
+   "JPMorgan Chase",
+   "FinCEN",
+   "Binance",
+   "Black October"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/07/jamie-dimon-bill-gates-ai-cyber-security-concerns/"
+  ]
+ },
+ {
+  "headline": "RBC: a 2 trillion dollar federal deficit, alongside the AI build out, is stimulating a U.S. economy growing 4.3 percent",
+  "keywords": [
+   "RBC",
+   "Atlanta Fed",
+   "GDPNow",
+   "Research Affiliates",
+   "federal deficit",
+   "hyperscalers"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/07/us-economic-growth-gdp-drivers-ai-buildout-federal-budget-deficit-mediare-social-security/"
+  ]
+ },
+ {
+  "headline": "Satya Nadella's essay The Two Frontiers of Intelligence asks how much intelligence a task is worth and urges routing by difficulty",
+  "keywords": [
+   "Satya Nadella",
+   "The Two Frontiers of Intelligence",
+   "LinkedIn",
+   "George Stigler",
+   "cost-to-outcome frontier",
+   "Microsoft"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/07/microsoft-ceo-satya-nadella-ai-question-every-business-should-asking-how-much-intelligence-task-worth-cfo/"
+  ],
+  "review_note": "Different event: the December 4 story covered Nadella's Pragmatic Engineer interview on the Cowork team and possible layoffs, while this is his December 6 LinkedIn essay on the cost of intelligence per task."
+ }
+]
