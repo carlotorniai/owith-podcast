@@ -1,0 +1,96 @@
+[
+ {
+  "headline": "Canva admits it jumped the gun on AI and relaunches around Cora, a single AI agent backed by human-made templates, after cutting its growth forecast to 20 percent",
+  "keywords": [
+   "Canva",
+   "Cora",
+   "Cliff Obrecht",
+   "Melanie Perkins",
+   "Canva AI 2.0",
+   "Creator Fund",
+   "Blackbird",
+   "Airtree"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/08/canva-jumped-the-gun-ai-cora-relaunch/"
+  ]
+ },
+ {
+  "headline": "Fei-Fei Li, three weeks into her role as AMD chief scientist, says the U.S. still cannot check frontier labs' work and urges a permanent National AI Research Resource",
+  "keywords": [
+   "Fei-Fei Li",
+   "AMD",
+   "World Labs",
+   "Lisa Su",
+   "NAIRR",
+   "CREATE AI Act",
+   "Jeremy Kahn",
+   "Atlas"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/08/fei-fei-li-amd-godmother-of-ai-nairr-recursive-self-improvement-nvidia-brainstorm-ai/"
+  ]
+ },
+ {
+  "headline": "Update: Nvidia admits SEC filings on Jensen Huang's 26 billion dollar trust and LLC tax strategy were incorrect and files a corrected Form 4",
+  "keywords": [
+   "Nvidia",
+   "Jensen Huang",
+   "Form 4",
+   "New York Times",
+   "Tim Teter",
+   "trusts"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/08/nvidia-sec-filings-jensen-huang-26-billion-tax-strategy/"
+  ],
+  "follow_up_of": "2026-12-06#2",
+  "new_fact": "On December 8 Nvidia filed a correction disclosing previously undisclosed trusts through which Jensen Huang holds 26 billion dollars in stock, and a spokesperson admitted an error in the original Form 4."
+ },
+ {
+  "headline": "Accenture Song CEO Ndidi Oteh says AI agents made fewer than 1 percent of U.S. Black Friday and Cyber Monday purchases but could reach 10 percent next year",
+  "keywords": [
+   "Accenture Song",
+   "Ndidi Oteh",
+   "Arm",
+   "Ami Badani",
+   "Accertify",
+   "Adyen",
+   "Black Friday",
+   "Cyber Monday"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/07/ai-shopping-agents-black-friday-accenture-song-oteh-arm-badani-brainstorm-ai/"
+  ]
+ },
+ {
+  "headline": "PitchBook and Vista Equity panelists expect more IPOs in 2027 but no boom, with OpenAI's expected listing as the test for cash-burning AI companies",
+  "keywords": [
+   "PitchBook",
+   "Nizar Tarhuni",
+   "Vista Equity Partners",
+   "Ashley MacNeill",
+   "Term Sheet",
+   "Allie Garfinkle",
+   "OpenAI IPO"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/08/wall-street-2027-ipo-outlook-more-deals-no-boom/"
+  ]
+ },
+ {
+  "headline": "Ladders finds 41 percent of AI governance, risk and ethics roles pay up to 200,000 dollars or more, with Walmart offering up to 416,000 dollars",
+  "keywords": [
+   "Ladders",
+   "Marc Cenedella",
+   "Walmart",
+   "Moody's",
+   "Citi",
+   "Deutsche Bank",
+   "AI governance"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/08/job-pays-over-200k-six-figure-salary-to-stop-ai-going-rogue-doing-something-dumb-walmart-ai-ethics-director/"
+  ]
+ }
+]

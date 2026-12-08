@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-09",
+  "window_days": 7,
+  "ledger_stories": 39,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Canva admits it jumped the gun on AI and relaunches around Cora, a single AI agent backed by human-made templates, after cutting its growth forecast to 20 percent",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Fei-Fei Li, three weeks into her role as AMD chief scientist, says the U.S. still cannot check frontier labs' work and urges a permanent National AI Research Resource",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Update: Nvidia admits SEC filings on Jensen Huang's 26 billion dollar trust and LLC tax strategy were incorrect and files a corrected Form 4",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Accenture Song CEO Ndidi Oteh says AI agents made fewer than 1 percent of U.S. Black Friday and Cyber Monday purchases but could reach 10 percent next year",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "PitchBook and Vista Equity panelists expect more IPOs in 2027 but no boom, with OpenAI's expected listing as the test for cash-burning AI companies",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Ladders finds 41 percent of AI governance, risk and ethics roles pay up to 200,000 dollars or more, with Walmart offering up to 416,000 dollars",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
