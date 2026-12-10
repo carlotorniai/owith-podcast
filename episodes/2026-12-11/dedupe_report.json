@@ -1,0 +1,49 @@
+{
+  "target_date": "2026-12-11",
+  "window_days": 7,
+  "ledger_stories": 38,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Kevin Warsh's Fed raises rates a quarter point to 4 to 4.25 percent as data center construction hits a record 105.2 billion dollar pace and home sales slump",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "McKinsey Global Institute puts up to 12 trillion dollars of U.S. value at stake from AI by 2035 and says consumers are the primary beneficiary",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Apollo's Marc Rowan warns the AI ecosystem is somewhat at risk because Nvidia is both its dominant supplier and its financier",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Applied Digital prices 1.49 billion dollars of junk-rated bonds at 8.5 percent to build Meta's Delta Forge 1 data center in Boyce, Louisiana",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Spotify cuts about 400 jobs, 5 percent of staff, and may cut 250 more in 2027 as co-CEOs Alex Norstrom and Gustav Soderstrom cite the biggest shift since piracy",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Latent Labs unveils Latent-X3 for highly selective antibody design and signs a partnership with AbbVie",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 7,
+      "headline": "Tacit Labs raises a 48 million dollar Series A led by Sequoia and a16z to tune frontier models for drug discovery toward a zero-person biotech",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}

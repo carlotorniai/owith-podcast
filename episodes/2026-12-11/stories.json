@@ -1,0 +1,37 @@
+[
+  {
+    "headline": "Kevin Warsh's Fed raises rates a quarter point to 4 to 4.25 percent as data center construction hits a record 105.2 billion dollar pace and home sales slump",
+    "keywords": ["Kevin Warsh", "Federal Reserve", "Census Bureau", "National Association of Realtors", "Laura Ullrich", "Indeed Hiring Lab"],
+    "urls": ["https://fortune.com/2026/12/09/kevin-warsh-rate-hike-housing-construction-economy-boom-bust-ai-data-centers/"]
+  },
+  {
+    "headline": "McKinsey Global Institute puts up to 12 trillion dollars of U.S. value at stake from AI by 2035 and says consumers are the primary beneficiary",
+    "keywords": ["McKinsey Global Institute", "Tanguy Catlin", "Kevin Russell", "Sam Altman", "William Nordhaus", "Revelio Labs"],
+    "urls": ["https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/"]
+  },
+  {
+    "headline": "Apollo's Marc Rowan warns the AI ecosystem is somewhat at risk because Nvidia is both its dominant supplier and its financier",
+    "keywords": ["Marc Rowan", "Apollo", "Goldman Sachs U.S. Financial Services Conference", "CoreWeave", "GMAC", "Ford Motor Credit"],
+    "urls": ["https://fortune.com/2026/12/09/apollo-marc-rowan-nvidia-ai-financing-risk/"]
+  },
+  {
+    "headline": "Applied Digital prices 1.49 billion dollars of junk-rated bonds at 8.5 percent to build Meta's Delta Forge 1 data center in Boyce, Louisiana",
+    "keywords": ["Applied Digital", "Delta Forge 1", "Boyce", "Louisiana", "Cleco Power", "Fitch", "Crossers LLC"],
+    "urls": ["https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/"]
+  },
+  {
+    "headline": "Spotify cuts about 400 jobs, 5 percent of staff, and may cut 250 more in 2027 as co-CEOs Alex Norstrom and Gustav Soderstrom cite the biggest shift since piracy",
+    "keywords": ["Spotify", "Alex Norstrom", "Gustav Soderstrom", "Daniel Ek", "Universal Music Group"],
+    "urls": ["https://fortune.com/2026/12/10/spotify-is-laying-off-5-of-its-staff-and-another-250-jobs-could-go-in-2027-as-its-co-ceos-confront-the-industrys-biggest-shift-since-piracy/"]
+  },
+  {
+    "headline": "Latent Labs unveils Latent-X3 for highly selective antibody design and signs a partnership with AbbVie",
+    "keywords": ["Latent Labs", "Latent-X3", "Simon Kohl", "AbbVie", "Jonathon Sedgwick", "KRAS", "AlphaFold"],
+    "urls": ["https://fortune.com/2026/12/10/deepmind-veterans-latent-labs-unveils-x3-for-more-selective-antibody-design-signs-abbvie-partnership/"]
+  },
+  {
+    "headline": "Tacit Labs raises a 48 million dollar Series A led by Sequoia and a16z to tune frontier models for drug discovery toward a zero-person biotech",
+    "keywords": ["Tacit Labs", "Anne Marie Droste", "Nicole Fitzgerald", "Sequoia", "a16z", "LifeSciBench"],
+    "urls": ["https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/"]
+  }
+]
