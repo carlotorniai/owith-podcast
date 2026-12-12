@@ -1,0 +1,34 @@
+[
+  {
+    "headline": "OpenAI launches GPT-6.3 Astra, a general purpose flagship with audio and on-screen input, a month after GPT-6.2 fell flat",
+    "keywords": ["OpenAI", "GPT-6.3 Astra", "Sam Altman", "Thibault Sottiaux", "Codex", "ChatGPT", "Jill Hazelbaker"],
+    "urls": ["https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"],
+    "review_note": "The December 6 story covered OpenAI's revenue run rate after GPT-6.2; this is the launch of a new model, GPT-6.3 Astra, on December 11."
+  },
+  {
+    "headline": "ERCOT audit ordered by outgoing Texas Gov. Greg Abbott: two thirds of 429 proposed data center sites have no customer, against 4 trillion dollars of planned spending",
+    "keywords": ["ERCOT", "Greg Abbott", "Gina Hinojosa", "Pablo Vegas", "Texas", "Owen Lamont"],
+    "urls": ["https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/"]
+  },
+  {
+    "headline": "EY and Oxford Economics survey: 41 percent of large companies let AI agents approve material decisions, but only 6 percent can reliably catch and undo mistakes",
+    "keywords": ["EY", "Oxford Economics", "Gartner", "Anushree Verma", "Blackstraw", "Graham Neubig"],
+    "urls": ["https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/"]
+  },
+  {
+    "headline": "AI app builders Anything and Rocket.new shut down within two weeks as OpenAI and Anthropic sell their own coding tools",
+    "keywords": ["Anything", "Rocket.new", "DhiWise", "Footwork", "Salesforce Ventures", "Hack VC", "Lovable"],
+    "urls": ["https://fortune.com/2026/12/12/anything-rocket-ai-app-builders-shut-down/"]
+  },
+  {
+    "headline": "AI-orchestrated attacks using the repurposed Artex agent platform hit unemployment systems in at least 17 states, with seven shutting portals",
+    "keywords": ["Artex", "Autumn-27", "Greynoise", "HexStrike AI", "PentAGI", "Ahmed Hamza"],
+    "urls": ["https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/"]
+  },
+  {
+    "headline": "Daniela Amodei tells The Atlantic Anthropic still backs chip export controls despite Nvidia's 10 billion dollar stake bought alongside its IPO",
+    "keywords": ["Daniela Amodei", "Anthropic", "Nvidia", "The Atlantic", "Dario Amodei", "H200"],
+    "urls": ["https://fortune.com/2026/12/12/anthropic-daniela-amodei-nvidia-chips-china-jensen-huang/"],
+    "review_note": "The December 9 story was about Nvidia's corrected Form 4 filings on Jensen Huang's trust; this is Anthropic's president restating its export control stance in a new Atlantic interview."
+  }
+]

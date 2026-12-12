@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-13",
+  "window_days": 7,
+  "ledger_stories": 38,
+  "results": [
+    {
+      "n": 1,
+      "headline": "OpenAI launches GPT-6.3 Astra, a general purpose flagship with audio and on-screen input, a month after GPT-6.2 fell flat",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "ERCOT audit ordered by outgoing Texas Gov. Greg Abbott: two thirds of 429 proposed data center sites have no customer, against 4 trillion dollars of planned spending",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "EY and Oxford Economics survey: 41 percent of large companies let AI agents approve material decisions, but only 6 percent can reliably catch and undo mistakes",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "AI app builders Anything and Rocket.new shut down within two weeks as OpenAI and Anthropic sell their own coding tools",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "AI-orchestrated attacks using the repurposed Artex agent platform hit unemployment systems in at least 17 states, with seven shutting portals",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Daniela Amodei tells The Atlantic Anthropic still backs chip export controls despite Nvidia's 10 billion dollar stake bought alongside its IPO",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
