@@ -1,0 +1,37 @@
+{
+  "target_date": "2026-12-14",
+  "window_days": 7,
+  "ledger_stories": 38,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Proposed class action accuses Wawa, Speedway and four other gas chains of using Kalibrate's AI pricing software to raise prices by up to 19 cents a gallon",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Hyperscaler bond issuance nearly stops amid Fed rate hikes, as Oracle default odds hit 29 percent and TD's Hans Mikkelsen predicts an AI funding bust in 2027",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "GPTZero flags 12.5 percent of guest op-eds at six major publications as at least partly AI-written, with the Wall Street Journal at about 24 percent in November",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Rivian's RJ Scaringe says the in-house RAP1 AI chip cost many hundreds of millions of dollars and will replace Nvidia chips, as Rivian launches Point to Point driving",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Amazon-backed X-energy plans its first Xe-100 plant, Long Mott, beside Dow's Seadrift complex in Texas after an NRC construction permit",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
