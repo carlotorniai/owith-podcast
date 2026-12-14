@@ -1,0 +1,91 @@
+[
+ {
+  "headline": "Dario Amodei tells 60 Minutes Anthropic does not know how its models work and wants rules to keep AI's self-improvement loop at human speed",
+  "keywords": [
+   "Dario Amodei",
+   "60 Minutes",
+   "Ross Douthat",
+   "Mustafa Suleyman",
+   "Sundar Pichai",
+   "Emily M. Bender",
+   "interpretability"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/14/dario-amodei-60-minutes-dont-know-how-ai-works-sam-altman-sundar-pichai/"
+  ]
+ },
+ {
+  "headline": "New York City Council forecasts a 7.5 billion dollar tax windfall leaning on AI and Wall Street, as Anthropic's IPO vesting brought in over 60 million dollars in a day",
+  "keywords": [
+   "New York City Council",
+   "Julie Menin",
+   "Mark Levine",
+   "Zohran Mamdani",
+   "Matt Rauschenbach",
+   "CBRE",
+   "California Legislative Analyst's Office"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/14/nyc-ai-tax-windfall-anthropic-ipo-council-forecast/"
+  ]
+ },
+ {
+  "headline": "Wave of cyberattacks across Asia-Pacific halts LG Energy Solution plants, cancels WHI Holdings' IPO and empties Woolworths shelves",
+  "keywords": [
+   "LG Energy Solution",
+   "WHI Holdings",
+   "Bain Capital",
+   "Woolworths",
+   "Changi Airport Group",
+   "Australia Post",
+   "Check Point Research",
+   "Anthony Albanese"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/13/asia-cyberattacks-korea-japan-australia-woolworths/"
+  ]
+ },
+ {
+  "headline": "Federal contractors brace as the FAR Council faces a December 19 deadline to propose post-quantum encryption upgrade rules, with costs unclear",
+  "keywords": [
+   "Federal Acquisition Regulatory Council",
+   "Professional Services Council",
+   "Jim Carroll",
+   "Robert Costello",
+   "GAO",
+   "Office of Management and Budget"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/14/nsa-post-quantum-encryption-rules-federal-contractors/"
+  ]
+ },
+ {
+  "headline": "CSIS study: China spent up to 5 trillion dollars from 2019 to 2024 on industrial policy, with the U.S. second at about 990 billion",
+  "keywords": [
+   "CSIS",
+   "Center for Strategic and International Studies",
+   "CHIPS and Science Act",
+   "Michael Froman",
+   "Council on Foreign Relations",
+   "Volkswagen"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/13/china-subsidies-state-support-5-trillion-competitive-edge-industrial-policy-arms-race/"
+  ]
+ },
+ {
+  "headline": "Nvidia's 60 million dollar retention awards for four executives after Jensen Huang's reinstatement show how a CEO crisis shifts C-suite leverage",
+  "keywords": [
+   "Nvidia",
+   "Jensen Huang",
+   "Jeff Rosenthal",
+   "ProjectNext Leadership",
+   "retention awards",
+   "Deloitte"
+  ],
+  "urls": [
+   "https://fortune.com/article/nvidia-retention-plan-ceo-jensen-huang-crisis-reshapes-power-csuite/"
+  ],
+  "review_note": "The December 9 story was Nvidia's corrected SEC filings on Huang's trusts; this is a different event, the board's 60 million dollar retention awards to four executives, never covered in the ledger."
+ }
+]
