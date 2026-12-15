@@ -1,0 +1,91 @@
+[
+ {
+  "headline": "JPMorgan's David Kelly warns a prolonged bear market could erase 25 trillion dollars of U.S. stock wealth as Goldman raises 12-month recession odds to 20 percent",
+  "keywords": [
+   "David Kelly",
+   "J.P. Morgan Asset Management",
+   "Goldman Sachs",
+   "Jessica Rindels",
+   "David Mericle",
+   "Bureau of Economic Analysis",
+   "Dean Baker"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/15/ai-wipeout-25-trillion-recession-capex-spike-david-kelly-jpmorgan-goldman/"
+  ]
+ },
+ {
+  "headline": "Palo Alto Networks CEO Nikesh Arora says AI-powered attacks have his 300 to 400 incident responders working 80-hour weeks and the industry is backed up",
+  "keywords": [
+   "Palo Alto Networks",
+   "Nikesh Arora",
+   "Unit 42",
+   "Barclays Global Technology Conference",
+   "DoorDash",
+   "CNBC"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/14/palo-alto-networks-ceo-nikesh-arora-ai-powered-cyberattacks-hackers-cybersecurity-incident-responders-80-hour-workweeks-genie-out-of-the-bottle/"
+  ]
+ },
+ {
+  "headline": "Google's ATLAS 2.0 study of 60 million Gemini interactions finds AI use broad but shallow at work and growing for household chores",
+  "keywords": [
+   "Google",
+   "ATLAS 2.0",
+   "Gemini",
+   "Anu Madgavkar",
+   "Zanna Iscenko",
+   "O*NET",
+   "Margaret Reid"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/15/google-atlas-ai-secretary-dishwasher-jobs-household-chores-gemini-study/"
+  ]
+ },
+ {
+  "headline": "Aurascape raises a 55 million dollar Series B to secure AI agents, as ClickHouse raises 500 million dollars at a 25 billion dollar valuation",
+  "keywords": [
+   "Aurascape",
+   "Moinul Khan",
+   "Seligman Ventures",
+   "Mayfield",
+   "Umesh Padval",
+   "ClickHouse",
+   "Zscaler"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/15/exclusive-aurascape-raises-55-million-series-b-to-do-what-cybersecurity-giants-cant/"
+  ],
+  "review_note": "Different event: Aurascape's and ClickHouse's December 15 rounds are new financings by different companies, unrelated to Exa's December 10 Series D."
+ },
+ {
+  "headline": "HP's DACH chief Adrian Mueller says the AI-driven memory shortage forces HP to renegotiate fixed-price customer contracts, with DRAM up 400 percent",
+  "keywords": [
+   "HP",
+   "Adrian Muller",
+   "RAMageddon",
+   "DRAM",
+   "DACH",
+   "The Independent"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/15/fortune-500-business-hp-dach-region/"
+  ]
+ },
+ {
+  "headline": "Asia's manufacturing base positions it to capture physical AI, as Chinese vendors ship 97 percent of humanoid robots and Beijing sets export licensing for legged robots from December 29",
+  "keywords": [
+   "Unitree",
+   "Nvidia GTC Taipei",
+   "Smart Analytics Global",
+   "Punggol Digital District",
+   "Lawrence Wong",
+   "Sharpa",
+   "Mohan Rajesh Elara"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/15/asia-physical-ai-boom-chatbots/"
+  ]
+ }
+]

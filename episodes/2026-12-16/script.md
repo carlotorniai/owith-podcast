@@ -1,0 +1,23 @@
+# AI bust could erase 25 trillion; hackers swamp Palo Alto | OWITH Daily
+
+Target date: 2026-12-16 (Wednesday), kind: daily
+
+Good morning from OWITH.ai, the briefing that gives you only what's important to hear in AI and tech. It's Wednesday, December 16.
+
+Today, a top Wall Street strategist puts a price on an AI market bust, and the chief of Palo Alto Networks says his incident responders are working eighty hour weeks.
+
+We start with the economy. Fortune reports that business investment reached fifteen percent of American GDP in the third quarter, a level topped only briefly in 1981 and 1982. David Kelly, chief global strategist at J.P. Morgan Asset Management, notes that eleven of the last twelve recessions were preceded by or coincided with a spike like this. He estimates a prolonged bear market could erase about twenty five trillion dollars of American stock wealth. Separately, Goldman Sachs raised its twelve month recession odds from fifteen to twenty percent and trimmed its 2027 growth forecast to two percent. For leaders, the takeaway is simple. The AI buildout now carries enough weight to steer the whole economy, and a stumble in AI stocks would reach well beyond tech.
+
+Next, security. Speaking at a Barclays conference, Palo Alto Networks chief executive Nikesh Arora said the company's three to four hundred incident responders are working eighty hour weeks. He said nobody in cybersecurity has resources for incident response right now, and that his team is literally backed up. Arora told CNBC that hackers use familiar techniques, now sped up by open source AI models, and that the genie is out of the bottle. Fortune adds that the company's Unit 42 researchers found one person trying to hack nineteen companies at once with an AI model. The practical point: if the biggest security firms are short of responders, a breach response plan that depends on calling one in may need a second look.
+
+On how people actually use AI, Google economists have published a second large study of sixty million interactions with Gemini and AI Mode in Search. Fortune reports that AI now touches occupations covering ninety two percent of American employment, yet use stays broad and shallow. Just two hundred fifty tasks generate almost three quarters of work related use. Nine in ten conversations happen outside work, and requests for household jobs such as repairs and home management are rising. Google's Zanna Iscenko described the work tasks as the cognitive spine of white collar jobs. The lesson for executives is that adoption is wide, while deep automation of whole jobs has barely moved since July.
+
+In venture funding, Fortune's Term Sheet reports that Aurascape raised a fifty five million dollar Series B, co led by Seligman Ventures and Mayfield. Its founders came from Palo Alto Networks and Zscaler, and chief executive Moinul Khan argues that legacy tools cannot read AI prompts, responses or agent actions. In the same roundup, database company ClickHouse announced a five hundred million dollar Series E at a twenty five billion dollar valuation, and Nikesh Arora joined its board. Investors are paying for two things at once: guarding AI agents and the data plumbing underneath them.
+
+Hardware buyers should also brace for higher bills. In a Fortune interview, Adrian Mueller, who runs HP in Germany, Austria and Switzerland, described what the industry now calls RAMageddon. Citing The Independent, Fortune reports that memory prices rose four hundred percent between August 2024 and July this year, driven by the AI data center buildout. Mueller said HP is going back to customers to renegotiate long term contracts that once had roughly fixed prices. He expects demand for memory and storage to stay high for at least two years. Budget for laptop refreshes accordingly.
+
+Finally, robots. Fortune reports that Chinese vendors shipped more than ninety seven percent of the world's humanoid robots in the first half of this year, according to Smart Analytics Global. Nvidia's first open humanoid design pairs an American brain with a Unitree body built in China. Beijing will require export licenses for high performance legged robots and their control software from December 29. Singapore, meanwhile, opened its Punggol Digital District, where more than fifty robots will work from 2027. If physical AI takes off, Asia's factories may capture far more of the value than they did in the chatbot era.
+
+The thread today is cost. AI is pushing up the price of memory, security talent and capital, and the bill is starting to show in the wider economy.
+
+That's it for today. Thanks for listening to OWITH.ai. See you tomorrow.
