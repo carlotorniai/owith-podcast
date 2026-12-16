@@ -1,0 +1,100 @@
+[
+ {
+  "headline": "Kentucky, Rhode Island, New Mexico and New Hampshire sue nine U.S. and Chinese AI labs in Rhode Island federal court seeking an injunction to pause high-risk model development",
+  "keywords": [
+   "Kentucky",
+   "Rhode Island",
+   "New Mexico",
+   "New Hampshire",
+   "DeepSeek",
+   "Moonshot AI",
+   "Z.ai",
+   "Alibaba",
+   "Paul Christiano",
+   "Hugging Face"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/"
+  ]
+ },
+ {
+  "headline": "Google pays a record one billion dollar FTC settlement over Gemini and children's privacy under COPPA, adding parent and school controls to switch off AI Mode",
+  "keywords": [
+   "Google",
+   "FTC",
+   "COPPA",
+   "Gemini",
+   "Family Link",
+   "Chris Phillips",
+   "Andrew Ferguson",
+   "AI Mode"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+  ],
+  "review_note": "Different event: the December 16 story was Google's ATLAS 2.0 usage study, while this is the FTC's one billion dollar COPPA settlement over offering Gemini to children."
+ },
+ {
+  "headline": "Goldman Sachs estimates AI trims U.S. payroll growth by about 5,000 jobs a month and warns clerical jobs face more pressure as adoption rises from roughly 25 percent",
+  "keywords": [
+   "Goldman Sachs",
+   "Abhay Duggirala",
+   "Bureau of Labor Statistics",
+   "St. Louis Fed",
+   "Stanford Digital Economy Lab",
+   "Jevons paradox"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/16/goldman-sachs-ai-jobs-substitution-clerical-workers-adoption-gap/"
+  ]
+ },
+ {
+  "headline": "Kathy Hochul's FutureWorks Commission report proposes a New York wage insurance pilot for workers who take pay cuts after AI layoffs",
+  "keywords": [
+   "Kathy Hochul",
+   "FutureWorks Commission",
+   "Tom Perez",
+   "wage insurance",
+   "Reemployment Trade Adjustment Assistance",
+   "Robert Litan",
+   "New York"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/16/hochul-futureworks-ai-wage-insurance-pay-cuts-layoffs/"
+  ]
+ },
+ {
+  "headline": "Physical Intelligence unveils its pi1 robot model as developers wire OpenAI's Skydive to robots and Jitendra Malik bets against four hard tasks",
+  "keywords": [
+   "Physical Intelligence",
+   "pi1",
+   "Sergey Levine",
+   "Skydive",
+   "Tutor Intelligence",
+   "Josh Gruenstein",
+   "Jitendra Malik",
+   "Proception",
+   "Jay Li"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/"
+  ]
+ },
+ {
+  "headline": "South Korea launches AI for All, free government AI agents for 52 million citizens built on homegrown models from SK Telecom, Kakao and LG",
+  "keywords": [
+   "South Korea",
+   "AI for All",
+   "Ministry of Science and ICT",
+   "Bae Kyung-hoon",
+   "Lee Jae Myung",
+   "SK Telecom",
+   "Kakao",
+   "EXAONE",
+   "KT"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/16/south-korea-free-ai-agents-homegrown-models/"
+  ]
+ }
+]

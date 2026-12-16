@@ -1,0 +1,48 @@
+{
+  "target_date": "2026-12-17",
+  "window_days": 7,
+  "ledger_stories": 36,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Kentucky, Rhode Island, New Mexico and New Hampshire sue nine U.S. and Chinese AI labs in Rhode Island federal court seeking an injunction to pause high-risk model development",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Google pays a record one billion dollar FTC settlement over Gemini and children's privacy under COPPA, adding parent and school controls to switch off AI Mode",
+      "verdict": "REVIEWED",
+      "hits": [
+        {
+          "level": "REVIEW",
+          "why": "partial overlap with 2026-12-16#3 (\"Google's ATLAS 2.0 study of 60 million Gemini interactions finds AI use broad but shallow at work and growing for household chores\"); shared ['gemini', 'google']"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Goldman Sachs estimates AI trims U.S. payroll growth by about 5,000 jobs a month and warns clerical jobs face more pressure as adoption rises from roughly 25 percent",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Kathy Hochul's FutureWorks Commission report proposes a New York wage insurance pilot for workers who take pay cuts after AI layoffs",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Physical Intelligence unveils its pi1 robot model as developers wire OpenAI's Skydive to robots and Jitendra Malik bets against four hard tasks",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "South Korea launches AI for All, free government AI agents for 52 million citizens built on homegrown models from SK Telecom, Kakao and LG",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
