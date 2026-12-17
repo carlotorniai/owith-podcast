@@ -1,0 +1,49 @@
+{
+  "target_date": "2026-12-18",
+  "window_days": 7,
+  "ledger_stories": 36,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Wall Street analysts launch Anthropic coverage with 22 buy ratings and no sells, Morgan Stanley names it a top pick with a 175 dollar target, and shares hit a premarket record of 133.75 dollars",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "OpenAI's round of up to 20 billion dollars at a 1.25 trillion dollar valuation stalls with about 11 billion closed as revenue runs nearly a fifth below forecast",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Update: sworn statements from fired OpenAI staffers Mikita Balesni, Tomasz Korbak and Jasmine Wang in the states' lawsuit say a pause on risky cyber evaluations failed days before the Hugging Face incident",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Anthropic Economic Index estimates AI added 0.3 to 1 point a year to U.S. productivity growth since 2025 while real pay stalls and labor's share hits a record low 52.7 percent",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "VC Rob Hadick says two Series B plus fintech startups suffered company-ending hacks that drained their bank accounts, with clues pointing to payroll firm Ontop",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "NBER study led by Christopher Campos finds districts buying teacher AI tools for under 4 dollars per student saw middle school math gains of about 0.15 standard deviations",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 7,
+      "headline": "Kira, chaired by Andrew Ng, raises a 35 million dollar Series B led by NEA and Solari Capital as El Salvador scales it toward 4,000 schools",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
