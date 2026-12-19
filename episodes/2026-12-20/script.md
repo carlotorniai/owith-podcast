@@ -1,0 +1,21 @@
+# Lutnick lifts Nvidia; inside the AI safety watchdogs | OWITH Daily
+
+Target date: 2026-12-20 (Sunday), kind: daily
+
+Good morning from OWITH.ai, the briefing that gives you only what's important to hear in AI and tech. It's Sunday, December 20.
+
+Today, a Senate hearing hands Nvidia a three hundred billion dollar rally and a possible kill switch rule, and we look inside the Berkeley hub where outside evaluators try to keep the AI labs honest.
+
+We start in Washington. Commerce Secretary Howard Lutnick spent more than three hours before the Senate Banking Committee on Thursday, Fortune reports. He said he did not believe Jensen Huang endangered national security or knew about suspected chip smuggling by the customer Megaspeed, and that Huang should not be indicted. Nvidia closed up almost twelve percent, adding more than three hundred billion dollars in market value, though the stock is still more than forty percent below its October high. Lutnick also said Commerce is writing a rule, expected within a month, that would require chipmakers to build in software that disables restricted chips if they reach China. Nvidia's former security chief has warned that kill switches are a gift to hackers. For buyers of advanced chips, export compliance may soon be built into the hardware.
+
+Our second story is about who checks the labs. Fortune takes us inside Constellation, a research center in Berkeley that houses more than twenty five AI safety organizations. Among them, METR now has staff embedded at Anthropic and is one of four groups in OpenAI's first round of embedded assessments. The access has limits. METR says Anthropic redacted most of the evidence its evaluators found most informative, and Apollo Research says OpenAI narrowed the scope of its review, a claim OpenAI's research chief Mark Chen calls a mischaracterization. The Trump administration accuses these groups of stoking fear to slow innovation. Since no federal rule requires this access, the labs still set the terms.
+
+From Washington's chip worries to Europe's. Fortune reports on how Europe guards two chokepoints in chipmaking: the Dutch firm ASML and the German optics maker Zeiss, the sole supplier of mirrors for ASML's extreme ultraviolet machines. Zeiss has filed more than two thousand related patent applications and raised its lobbying spending in Berlin. The news hook is the proposed MATCH Act in Washington, which would push allies to align with American export controls on chipmaking tools sold to China. Dutch Prime Minister Rob Jetten called it exceptionally unwise and sent a minister to lobby against it. Europe's leverage sits in a few companies, and Washington wants a say in how it is used.
+
+On public attitudes, Fortune reports that a twenty year old Stanford student, Thijs Simonian, used OpenAI's new GPT six point three Astra model to turn one hundred nine FBI photos of shredded papers from Jeffrey Epstein's island into one hundred eighty two reconstructed panels. Most of the material is mundane, and no one has independently repeated his test. The same week, Avengers Doomsday opened with a fifty percent score on Rotten Tomatoes, the lowest for any Avengers film, as fans hunted its trailers for signs of generative AI. Nobody has shown that Marvel used it. The lesson for brands is that audiences reward AI that does hard, useful work and punish even the suspicion of it in creative work.
+
+Finally, a warning on how companies measure adoption. Becca Carroll, chief strategy officer at the design firm IDEO, tells Fortune that many companies have been tokenmaxxing, pushing employee AI usage to high levels without changing how work gets done. Her example is an agent that now moves a document from procurement to legal, where nobody asked whether the process should exist at all. She argues that treating AI only as an efficiency tool is the worst outcome, and that winners will aim to make customers value them far more. IDEO's chief executive Mike Peng compares the moment to factories that kept their steam era layouts for decades after electricity arrived.
+
+The thread today is control, as governments, evaluators and executives all try to decide who sets the terms for powerful technology.
+
+That's it for today. Thanks for listening to OWITH.ai. See you tomorrow.

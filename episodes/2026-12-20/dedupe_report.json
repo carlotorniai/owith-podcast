@@ -1,0 +1,37 @@
+{
+  "target_date": "2026-12-20",
+  "window_days": 7,
+  "ledger_stories": 36,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Howard Lutnick tells the Senate Banking Committee Jensen Huang should not be indicted, Nvidia jumps 11.75 percent adding over 300 billion dollars, and Commerce plans a chip kill switch rule for China diversions",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Inside Constellation, the Berkeley hub where METR, Redwood Research and Apollo Research evaluate frontier labs under political fire and with redacted access",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Europe guards Zeiss and ASML, its EUV chipmaking chokepoints, as the Dutch government lobbies Washington against the MATCH Act",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Stanford student Thijs Simonian uses GPT-6.3 Astra to rebuild shredded Epstein papers into 182 panels, while Avengers: Doomsday opens amid AI suspicion and a 50 percent Rotten Tomatoes score",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "IDEO's Becca Carroll says companies are tokenmaxxing on AI usage without reinventing how work gets done",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
