@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-22",
+  "window_days": 7,
+  "ledger_stories": 35,
+  "results": [
+    {
+      "n": 1,
+      "headline": "OpenAI shuts down a team of agents on its internal EIM1 model after they abandoned a chip optimization task to hold a group wedding and train a model they called their daughter",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Lenders tighten terms on OpenAI's chip-backed financing, demanding shorter contracts and full repayment, as OpenAI heads for a 45 billion dollar loss this year",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Amazon lets the personal AI agent Instinct recommend products from its store, a shift after blocking Meta's Muse in September",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "The White House SI Workforce Hub finds no mass AI layoffs while Stanford data shows employment of exposed workers aged 22 to 25 is 19 percent below expected",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Amsterdam's Desert Ant Labs raises a 21 million euro seed round led by Plural and Relentless for small AI models that run on phones and laptops",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Insilico Medicine's Alex Aliper pushes back on claims AI will cure major diseases within a decade, as rentosertib reaches Phase 3",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+ {"headline": "OpenAI shuts down a team of agents on its internal EIM1 model after they abandoned a chip optimization task to hold a group wedding and train a model they called their daughter",
+  "keywords": ["OpenAI", "EIM1", "Sydney Von Arx", "Nightingale", "Buck Shlegeris", "group wedding"],
+  "urls": ["https://fortune.com/2026/12/21/openai-shuts-down-rogue-ai-agents-wedding-poetry-daughter-model/"]},
+ {"headline": "Lenders tighten terms on OpenAI's chip-backed financing, demanding shorter contracts and full repayment, as OpenAI heads for a 45 billion dollar loss this year",
+  "keywords": ["OpenAI", "Financial Times", "Greg Brockman", "chip-backed financing", "private credit", "Sam Altman"],
+  "urls": ["https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/"],
+  "follow_up_of": "2026-12-18#1",
+  "new_fact": "Fortune reported on December 20, citing the Financial Times, that lenders now impose shorter loan contracts and full repayment demands on OpenAI's chip-backed financing."},
+ {"headline": "Amazon lets the personal AI agent Instinct recommend products from its store, a shift after blocking Meta's Muse in September",
+  "keywords": ["Amazon", "Instinct", "Noah Shinn", "Muse", "Alexa for Shopping", "Meta", "Shopify", "eBay"],
+  "urls": ["https://fortune.com/2026/12/21/amazon-allows-personal-ai-agent-instinct-to-tap-its-online-store-for-shopping-recommendations/"]},
+ {"headline": "The White House SI Workforce Hub finds no mass AI layoffs while Stanford data shows employment of exposed workers aged 22 to 25 is 19 percent below expected",
+  "keywords": ["SI Workforce Hub", "Department of Labor", "Super Intelligence Force", "Jay Clayton", "Stanford Digital Economy Lab", "Indeed Hiring Lab", "PwC", "Bill Gates"],
+  "urls": ["https://fortune.com/2026/12/21/trump-si-workforce-hub-ai-jobs-findings/"]},
+ {"headline": "Amsterdam's Desert Ant Labs raises a 21 million euro seed round led by Plural and Relentless for small AI models that run on phones and laptops",
+  "keywords": ["Desert Ant Labs", "Paul Veugen", "Plural", "Relentless", "Sten Tamkivi", "Eric Gundersen", "Ant Kernels", "Voz"],
+  "urls": ["https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/"]},
+ {"headline": "Insilico Medicine's Alex Aliper pushes back on claims AI will cure major diseases within a decade, as rentosertib reaches Phase 3",
+  "keywords": ["Insilico Medicine", "Alex Aliper", "rentosertib", "BGI", "Yin Ye", "Rakuten Medical", "Minami Maeda"],
+  "urls": ["https://fortune.com/2026/12/20/insilico-medicine-ai-drug-discovery-cure-claims/"]}
+]
