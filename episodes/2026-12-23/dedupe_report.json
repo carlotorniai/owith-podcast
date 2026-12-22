@@ -1,0 +1,48 @@
+{
+  "target_date": "2026-12-23",
+  "window_days": 7,
+  "ledger_stories": 35,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Satya Nadella warns AI-powered cyberattacks risk a permanent tax on the world, citing breaches at DoorDash, the FBI and the CIA",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "OpenAI releases GPT-6.2 Cyber and GPT-Ada to vetted customers only, bringing its 2026 model count to 51",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Update: OpenAI removes Mia Glaese from oversight of safety work, with safety lead Saachi Jain now reporting to Mark Chen",
+      "verdict": "FOLLOWUP",
+      "hits": [
+        {
+          "level": "FOLLOWUP",
+          "why": "declared follow up of 2026-12-18#3 with new fact"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "Timothee Chalamet's SNL plea for AI guardrails sets off a fight as the Winklevoss twins, Elon Musk and David Sacks tie it to Anthropic's 40 million dollar political spending",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Hidden AI debt: Bloomberg counts 4.8 trillion dollars in off-balance-sheet commitments at Nvidia, Microsoft, Alphabet, Amazon, Meta, Oracle and Anthropic as Fitch warns leverage is harder to track",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Palm oil giant SD Guthrie rezones Malaysian plantations into industrial parks for data centers as Malaysia approves 60 projects",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}

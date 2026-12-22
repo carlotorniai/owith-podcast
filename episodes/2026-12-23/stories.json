@@ -1,0 +1,98 @@
+[
+ {
+  "headline": "Satya Nadella warns AI-powered cyberattacks risk a permanent tax on the world, citing breaches at DoorDash, the FBI and the CIA",
+  "keywords": [
+   "Satya Nadella",
+   "Microsoft",
+   "LinkedIn",
+   "DoorDash",
+   "National Crime Information Center",
+   "CIA",
+   "NSA"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/21/microsoft-ceo-satya-nadella-ai-cybersecurity-risks-hackers-anthropic-openai-tech/"
+  ]
+ },
+ {
+  "headline": "OpenAI releases GPT-6.2 Cyber and GPT-Ada to vetted customers only, bringing its 2026 model count to 51",
+  "keywords": [
+   "OpenAI",
+   "GPT-6.2 Cyber",
+   "GPT-Ada",
+   "Daybreak Red",
+   "Voyager",
+   "Amazon Bedrock",
+   "Ada Lovelace"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"
+  ]
+ },
+ {
+  "headline": "Update: OpenAI removes Mia Glaese from oversight of safety work, with safety lead Saachi Jain now reporting to Mark Chen",
+  "keywords": [
+   "OpenAI",
+   "Mia Glaese",
+   "Saachi Jain",
+   "Mark Chen",
+   "Thibault Sottiaux",
+   "Wall Street Journal",
+   "METR"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership/"
+  ],
+  "follow_up_of": "2026-12-18#3",
+  "new_fact": "OpenAI confirmed on December 22 that Mia Glaese no longer oversees safety work, a reorganization first reported by the Wall Street Journal after the December 18 episode."
+ },
+ {
+  "headline": "Timothee Chalamet's SNL plea for AI guardrails sets off a fight as the Winklevoss twins, Elon Musk and David Sacks tie it to Anthropic's 40 million dollar political spending",
+  "keywords": [
+   "Timothee Chalamet",
+   "Saturday Night Live",
+   "Chuck Schumer",
+   "Cameron Winklevoss",
+   "Elon Musk",
+   "David Sacks",
+   "Public First Action",
+   "Jack Clark",
+   "Leading the Future"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/22/timothee-chalamet-snl-ai-guardrails-winklevoss-musk-anthropic-schumer/"
+  ]
+ },
+ {
+  "headline": "Hidden AI debt: Bloomberg counts 4.8 trillion dollars in off-balance-sheet commitments at Nvidia, Microsoft, Alphabet, Amazon, Meta, Oracle and Anthropic as Fitch warns leverage is harder to track",
+  "keywords": [
+   "Fitch Ratings",
+   "Bloomberg",
+   "CoreWeave",
+   "Lambda",
+   "Nebius",
+   "Oracle",
+   "Broadcom",
+   "Term Sheet"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/22/ai-boom-biggest-risk-nvidia-neoclouds-coreweave-chips-gpu-wall-street/"
+  ]
+ },
+ {
+  "headline": "Palm oil giant SD Guthrie rezones Malaysian plantations into industrial parks for data centers as Malaysia approves 60 projects",
+  "keywords": [
+   "SD Guthrie",
+   "Mohd Haris Mohd Arshad",
+   "Tera Data Centers",
+   "YTL Power",
+   "Negeri Sembilan",
+   "Johor",
+   "Anwar Ibrahim",
+   "MIDA"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/22/sd-guthrie-palm-oil-giant-data-centers-malaysia/"
+  ]
+ }
+]
