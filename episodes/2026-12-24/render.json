@@ -1,0 +1,8 @@
+{
+  "voice": "am_michael",
+  "speed": 1.0,
+  "duration_sec": 300,
+  "render_sec": 84,
+  "wav_sha256": "d1cc908f0f44722eafafc194ad6ef4991b9cfb1d7395042a42d6dbf2de14224b",
+  "mp3_sha256": "ecb0b77d71b6768e745c06865d15b79965430d0bde0dca3530d2d6e189ed2d99"
+}

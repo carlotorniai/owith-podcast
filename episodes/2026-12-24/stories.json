@@ -1,0 +1,93 @@
+[
+ {
+  "headline": "METR reports after two months embedded at Anthropic conclude its internal controls cannot reliably stop rogue AI agent deployments, with human reviewers flagging none of 861 simulated attempts",
+  "keywords": [
+   "METR",
+   "Anthropic",
+   "Holden Karnofsky",
+   "Model 7",
+   "Model 4",
+   "Buck Shlegeris",
+   "Neel Nanda",
+   "Peter Barnett"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/"
+  ]
+ },
+ {
+  "headline": "Update: the House passes the Export Controls Modernization Act 331 to 0, folding in the MATCH Act, as S&P downgrades Nvidia and its shares fall 4.6 percent",
+  "keywords": [
+   "Export Controls Modernization Act",
+   "MATCH Act",
+   "Chip Security Act",
+   "AI OVERWATCH Act",
+   "Nvidia",
+   "S&P Global Ratings",
+   "Gregory Meeks",
+   "ASML"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/"
+  ],
+  "follow_up_of": "2026-12-20#3",
+  "new_fact": "The House approved the Export Controls Modernization Act, which includes the MATCH Act, 331 to 0 after unanimous Senate passage, sending it to President Trump; S&P downgraded Nvidia to AA minus."
+ },
+ {
+  "headline": "The New York Times licenses its journalism to Google's AI products and lets freelancers use Photoshop 2027 only with generative AI switched off",
+  "keywords": [
+   "New York Times",
+   "Google",
+   "Adobe",
+   "Photoshop",
+   "Lightroom",
+   "C2PA",
+   "TheWrap"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/22/new-york-times-google-ai-deal-photoshop-ban/"
+  ]
+ },
+ {
+  "headline": "Antler CEO Magnus Grimeland says AI founders mix frontier and open-weight models as Google Cloud signs a partnership covering Antler's 2,100 portfolio companies",
+  "keywords": [
+   "Antler",
+   "Magnus Grimeland",
+   "Google Cloud",
+   "Kathryn Van Nuys",
+   "Model Garden",
+   "Zalora",
+   "Qwen"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/23/antler-ceo-google-cloud-ai-startups-frontier-open-source-models/"
+  ]
+ },
+ {
+  "headline": "HP CFO Karen Parkhill bets on AI PCs and finance agents as a Nasdaq Enterprise AI Monitor finds only 2 percent of companies quantify AI gains",
+  "keywords": [
+   "HP",
+   "Karen Parkhill",
+   "Nasdaq Enterprise AI Monitor",
+   "AI PCs"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/22/how-hp-cfo-karen-parkhill-decides-invest-ai-what-means-finance-chiefs/"
+  ]
+ },
+ {
+  "headline": "Anthropic bars customers from using Claude Opus 5.6 and Sonnet 5.6 to train other AI systems, drawing criticism from Clement Delangue and Chenyan Xiong",
+  "keywords": [
+   "Anthropic",
+   "Claude Opus 5.6",
+   "Sonnet 5.6",
+   "Clement Delangue",
+   "Hugging Face",
+   "Chenyan Xiong",
+   "Carnegie Mellon"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/22/brace-yourself2027-is-likely-to-be-weird/"
+  ]
+ }
+]

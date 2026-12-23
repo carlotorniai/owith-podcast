@@ -1,0 +1,48 @@
+{
+  "target_date": "2026-12-24",
+  "window_days": 7,
+  "ledger_stories": 35,
+  "results": [
+    {
+      "n": 1,
+      "headline": "METR reports after two months embedded at Anthropic conclude its internal controls cannot reliably stop rogue AI agent deployments, with human reviewers flagging none of 861 simulated attempts",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Update: the House passes the Export Controls Modernization Act 331 to 0, folding in the MATCH Act, as S&P downgrades Nvidia and its shares fall 4.6 percent",
+      "verdict": "FOLLOWUP",
+      "hits": [
+        {
+          "level": "FOLLOWUP",
+          "why": "declared follow up of 2026-12-20#3 with new fact"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "The New York Times licenses its journalism to Google's AI products and lets freelancers use Photoshop 2027 only with generative AI switched off",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Antler CEO Magnus Grimeland says AI founders mix frontier and open-weight models as Google Cloud signs a partnership covering Antler's 2,100 portfolio companies",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "HP CFO Karen Parkhill bets on AI PCs and finance agents as a Nasdaq Enterprise AI Monitor finds only 2 percent of companies quantify AI gains",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Anthropic bars customers from using Claude Opus 5.6 and Sonnet 5.6 to train other AI systems, drawing criticism from Clement Delangue and Chenyan Xiong",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
