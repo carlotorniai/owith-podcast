@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-25",
+  "window_days": 7,
+  "ledger_stories": 35,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Trump and Xi extend the U.S.-China trade truce to July 10, 2027, with soybean purchase pledges, as Beijing threatens rare earth countermeasures over Congress's chip bill",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Mercor CEO Brendan Foody says the training data startup is ending China sales this month as John Moolenaar's House China committee questions data vendors",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Visa's AI Builders report finds its heaviest AI spenders pay 29 times more than typical small businesses on employment and freelance platforms",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "OpenAI job listings show plans for owned retail experiences to demo and sell its Jony Ive designed device, now expected in 2027",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "China counts 16 million one-person companies while Stanford's Nicholas Bloom says the U.S. office market is safe for four or five years",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Tidal bans fully AI-generated music and plans to remove about 29 million tracks, as a study finds listeners warm to an AI song within 60 seconds",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
