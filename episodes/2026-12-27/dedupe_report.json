@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-27",
+  "window_days": 7,
+  "ledger_stories": 34,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Daniela Amodei becomes America's richest self-made woman after Anthropic's IPO, but the co-founders' 112 billion dollar charity pledge is revocable and has no timeline",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "If an AI-built portfolio falls 40 percent, who is responsible? Ulys, Coinbase and Robinhood give three different answers as the SEC leaves the rules unsettled",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Chase digital chief Chris Stang lets agents make authorized purchases but bars them from logging in to customer accounts",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "King Charles warns of the white heat of technology in his Christmas message as Pope Leo XIV calls AI increasingly complex and urgent",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Intel's John Healy says elderly patients opened up more to an Oversonic care robot than to human staff, but only once it had a face",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Prosper CEO Danielle Perszyk explains why AI slop Christmas ads all look the same: models still fail at real-world physics",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
