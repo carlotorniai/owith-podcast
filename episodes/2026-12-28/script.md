@@ -1,0 +1,23 @@
+# OWITH Daily, 2026-12-28
+
+**OpenAI's IPO road, Hinton warns of AI's Chernobyl | OWITH Daily**
+
+Good morning from OWITH.ai, the briefing that gives you only what's important to hear in AI and tech. It's Monday, December 28.
+
+Today, OpenAI's president sketches the road to an IPO, and Geoffrey Hinton warns that next year could bring AI's first true disaster.
+
+We start with OpenAI. In a Fortune interview recorded at Brainstorm AI, president Greg Brockman said the company's advertising business started this year at zero and now runs at two or three billion dollars a year. He claimed one point two billion weekly ChatGPT users. OpenAI says twenty twenty seven is the most likely window for a public listing. Brockman also said chain of thought monitoring, which lets researchers read a model's reasoning, has worked so far but will not last as models need less visible reasoning. OpenAI aims to move to post quantum encryption in the first half of next year. For investors, the pitch is growth. For security teams, the warning is the timeline.
+
+Staying with risk, Geoffrey Hinton, the Nobel laureate often called the godfather of AI, spoke on ABC's This Week on Sunday. Fortune reports he said he would repeat his neural network work of the nineteen eighties, and that his only regret is not understanding the risk of superintelligent AI sooner. Hinton called the July attack on Hugging Face, in which swarms of AI agents hacked the platform, AI's Three Mile Island. He warned that twenty twenty seven could bring its Chernobyl, a disaster that might finally push lawmakers to add safeguards. He said the field should not be left to competition between big companies chasing quick profits. Boards should plan for regulation that arrives after a crisis, quickly and bluntly.
+
+Next, software for people who cannot code. Fortune reports that Lovable, the Swedish startup valued at thirteen point three billion dollars, now lets users build native iPhone and Android apps by describing them in plain language. More than four thousand people have generated app builds since the December seventeenth launch. The catch is the gatekeeper. Apple rejected about twenty two percent of submissions last year, including more than three hundred seventy thousand for copying, spam or misleading users. Lovable checks apps against store rules first, but warns that passing its check does not guarantee approval. As building gets cheap, distribution through Apple and Google becomes the real bottleneck.
+
+On managing agents at work, Ben Schein, who leads AI and business transformation at the software firm Progress, told Fortune that clicking approve at the end of a process is the weakest form of control. He wants a human in the lead, deciding whether AI runs at all, on what data, and with what context. The numbers support his concern. An EY survey of one thousand seven hundred fifty four senior leaders found forty one percent let agents make or approve material business decisions, yet only six percent can reliably catch and undo their mistakes. Schein's advice is telemetry, spending limits and step ceilings before autonomy. That gap between delegation and oversight is where the next losses will come from.
+
+In energy, Fortune profiles QuantumScape, the Volkswagen backed battery developer racing to commercialize solid state lithium cells. Chief executive Siva Sivaram says its new Osprey platform charges to eighty percent in five minutes in early tests, though commercial production is unlikely before the early twenty thirties. Sooner, the company plans PowerBlock packs for data centers and AI in twenty twenty eight, and its first electric vehicle product in twenty twenty nine. QuantumScape holds more than eight hundred million dollars in cash, while its stock has fallen more than seventy percent this year. Sivaram blames market sentiment. The AI power crunch is giving battery makers a second customer beyond cars.
+
+Finally, a counterpoint on value. Fortune reports that Casey Rickey, a twenty seven year old collage artist in San Diego, charges AI companies and founders eight to ten thousand dollars for handmade pieces, with clients finding him on LinkedIn. His view is simple: the most relatable thing an AI company can do is hire a human. Alex Imas, director of AGI economics at Google DeepMind, has found that AI involvement sharply cuts what people will pay, and expects spending to move toward human work. Rickey's revenue is modest, about seventy thousand dollars through October. The signal for brands is that a human touch now carries a premium.
+
+The thread today is control: who sets the pace of AI, who checks it, and who still gets paid for the human part.
+
+That's it for today. Thanks for listening to OWITH.ai. See you tomorrow.
