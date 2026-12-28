@@ -1,0 +1,79 @@
+[
+ {
+  "headline": "Update: Trump lets the Export Controls Modernization Act become law without his signature on January 1, and SMIC, Samsung and SK Hynix shares slide",
+  "keywords": [
+   "Export Controls Modernization Act",
+   "Truth Social",
+   "SMIC",
+   "SK Hynix",
+   "Samsung Electronics",
+   "KOSPI",
+   "Floodlines Research",
+   "Taiwan"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/"
+  ],
+  "follow_up_of": "2026-12-24#2",
+  "new_fact": "On December 28 Trump said he would neither sign nor veto the bill, so it becomes law on January 1, 2027; SMIC fell 5.6 percent and the KOSPI 2 percent."
+ },
+ {
+  "headline": "Satya Nadella compares the AI era to the Renaissance, genius amid plagues and wars, and says AI agents should be treated as insider risks",
+  "keywords": [
+   "Satya Nadella",
+   "Microsoft",
+   "Ada Palmer",
+   "Inventing the Renaissance",
+   "Michelangelo",
+   "Leonardo da Vinci"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/28/microsoft-ceo-satya-nadella-warns-ai-era-like-renaissance-genius-among-suffering-wars-plagues/"
+  ],
+  "review_note": "The December 23 story was Nadella's warning on AI cyberattacks as a permanent tax; this is a separate December 27 essay on the Renaissance and keeping humans in control of AI agents."
+ },
+ {
+  "headline": "Otter CEO Sam Liang predicts always-on workplace AI that records everything employees say into a searchable database",
+  "keywords": [
+   "Otter.ai",
+   "Sam Liang",
+   "Web Summit",
+   "Lisbon"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/28/otter-ai-will-listen-to-us-and-record-what-we-say-in-the-future/"
+  ],
+  "review_note": "The December 27 story was Intel's John Healy on care robots at Web Summit; this is a different interview with Otter CEO Sam Liang about always-on workplace recording."
+ },
+ {
+  "headline": "A FINRA Foundation survey finds 76 percent of Americans uncomfortable sharing financial details with AI as PYMNTS data shows ChatGPT money use falling",
+  "keywords": [
+   "FINRA Foundation",
+   "PYMNTS",
+   "Tools for Humanity",
+   "Cloudflare",
+   "Trusted Agent Delegation",
+   "GoMining",
+   "Mark Zalan",
+   "Ajay Patel"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/28/ai-personal-finance-trust-finra-survey-who-pays/"
+  ]
+ },
+ {
+  "headline": "Bernie Sanders asks what doomsday-prepping billionaires like Sam Altman know, calls AI more dangerous than nuclear weapons and says Congress must act",
+  "keywords": [
+   "Bernie Sanders",
+   "Sam Altman",
+   "Napa Valley",
+   "Mark Zuckerberg",
+   "Kauai",
+   "Peter Thiel",
+   "Reid Hoffman"
+  ],
+  "urls": [
+   "https://fortune.com/2026/12/28/bernie-sanders-sam-altman-billionaires-doomsday-prep/"
+  ]
+ }
+]

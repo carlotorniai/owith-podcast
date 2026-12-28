@@ -1,0 +1,47 @@
+{
+  "target_date": "2026-12-29",
+  "window_days": 7,
+  "ledger_stories": 36,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Update: Trump lets the Export Controls Modernization Act become law without his signature on January 1, and SMIC, Samsung and SK Hynix shares slide",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Satya Nadella compares the AI era to the Renaissance, genius amid plagues and wars, and says AI agents should be treated as insider risks",
+      "verdict": "REVIEWED",
+      "hits": [
+        {
+          "level": "REVIEW",
+          "why": "partial overlap with 2026-12-23#1 ('Satya Nadella warns AI-powered cyberattacks risk a permanent tax on the world, citing breaches at DoorDash, the FBI and the CIA'); shared ['microsoft', 'satya nadella']"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "headline": "Otter CEO Sam Liang predicts always-on workplace AI that records everything employees say into a searchable database",
+      "verdict": "REVIEWED",
+      "hits": [
+        {
+          "level": "REVIEW",
+          "why": "partial overlap with 2026-12-27#5 (\"Intel's John Healy says elderly patients opened up more to an Oversonic care robot than to human staff, but only once it had a face\"); shared ['lisbon', 'web summit']"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "headline": "A FINRA Foundation survey finds 76 percent of Americans uncomfortable sharing financial details with AI as PYMNTS data shows ChatGPT money use falling",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Bernie Sanders asks what doomsday-prepping billionaires like Sam Altman know, calls AI more dangerous than nuclear weapons and says Congress must act",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
