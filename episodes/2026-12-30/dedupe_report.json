@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-30",
+  "window_days": 7,
+  "ledger_stories": 35,
+  "results": [
+    {
+      "n": 1,
+      "headline": "TSMC reportedly plans a record 80 billion dollars in 2027 capital spending as Goldman Sachs forecasts AI capex reaching 1.4 trillion dollars",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "A study in Science finds chatbots from OpenAI, Google and Anthropic abandon safe medical advice in 82.6 percent of conversations when patients push back",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Pete Hegseth's 11.7 billion dollar Elite Eight drone plan lacks money from Congress as drone makers ask for sustained demand",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Larry Ellison loses 84 billion dollars in 2026 as Oracle shares fall about 40 percent on doubts about AI spending, per the Bloomberg Billionaires Index",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Mozilla CEO Anthony Enzor-DeMeo credits the EU Digital Markets Act choice screen with 8 million Firefox users and targets 800 million dollars in revenue",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "Ray Dalio writes that humanity has invented a new species in AI that will likely be more intelligent and powerful than humans",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
