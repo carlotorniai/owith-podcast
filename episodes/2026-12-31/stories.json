@@ -1,0 +1,20 @@
+[
+ {"headline": "Google says an attacker used an employee credential to copy code for Gemini 4 Hydrogen and Gemini 4 Carbon over Christmas, and Alphabet files an 8-K",
+  "keywords": ["Google", "Gemini 4 Hydrogen", "Gemini 4 Carbon", "Heather Adkins", "Chris Betz", "Helen Toner", "Fairwinds", "8-K"],
+  "urls": ["https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/"]},
+ {"headline": "Meta chief AI officer Alexandr Wang apologizes after leaked audio of him telling founders humans are so stupid, as Frank Pallone promises guardrails",
+  "keywords": ["Alexandr Wang", "Meta", "New York Times", "Greenoaks", "Lindsay McKinley", "Frank Pallone", "Energy and Commerce Committee", "Scale AI"],
+  "urls": ["https://fortune.com/2026/12/30/alexandr-wang-meta-apology-humans-so-stupid-leaked-audio/"]},
+ {"headline": "Singapore charges Megaspeed with conspiring to move 161 million dollars of Nvidia-powered H800 servers toward China",
+  "keywords": ["Megaspeed", "Singapore", "Alice Huang", "H800", "Dell", "Asus", "Speedmatrix", "Eurasia Group", "Straits Times"],
+  "urls": ["https://fortune.com/2026/12/30/singapore-megaspeed-criminal-charges/"]},
+ {"headline": "Moore Threads unveils the MTT S6000 training GPU in Beijing days before new U.S. export controls take effect",
+  "keywords": ["Moore Threads", "MTT S6000", "Zhang Jianzhong", "Nikkei Asia", "Natixis", "Alicia Garcia Herrero", "Jyh An Lee", "DeepSeek V4.1 Flash"],
+  "urls": ["https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/"]},
+ {"headline": "Atlassian research finds workers get less blame when an AI agent sends a flawed report, as accountability replaces job loss as the top AI fear",
+  "keywords": ["Atlassian", "Conor Donegan", "Molly Sands", "Teamwork Lab", "Wharton", "GBK Collective", "moral crumple zone", "Madeleine Clare Elish", "The Know"],
+  "urls": ["https://fortune.com/article/ai-fear-mistakes-at-work-blame-moral-crumple-zone-atlassian/"]},
+ {"headline": "NACE survey finds a third of employers plan more entry-level hiring in 2027 and only 1 percent plan to replace those jobs with AI",
+  "keywords": ["NACE", "Job Outlook 2027", "Shawn VanDerziel", "Dell", "AbbVie", "GE Aerospace", "class of 2027", "Brooklyn College"],
+  "urls": ["https://fortune.com/2026/12/30/employers-plan-more-entry-level-hiring-in-2027-gen-z-jobs-nace-report/"]}
+]

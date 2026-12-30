@@ -1,0 +1,43 @@
+{
+  "target_date": "2026-12-31",
+  "window_days": 7,
+  "ledger_stories": 35,
+  "results": [
+    {
+      "n": 1,
+      "headline": "Google says an attacker used an employee credential to copy code for Gemini 4 Hydrogen and Gemini 4 Carbon over Christmas, and Alphabet files an 8-K",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Meta chief AI officer Alexandr Wang apologizes after leaked audio of him telling founders humans are so stupid, as Frank Pallone promises guardrails",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Singapore charges Megaspeed with conspiring to move 161 million dollars of Nvidia-powered H800 servers toward China",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "Moore Threads unveils the MTT S6000 training GPU in Beijing days before new U.S. export controls take effect",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Atlassian research finds workers get less blame when an AI agent sends a flawed report, as accountability replaces job loss as the top AI fear",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 6,
+      "headline": "NACE survey finds a third of employers plan more entry-level hiring in 2027 and only 1 percent plan to replace those jobs with AI",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
