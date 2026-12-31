@@ -1,0 +1,37 @@
+{
+  "target_date": "2027-01-01",
+  "window_days": 7,
+  "ledger_stories": 35,
+  "results": [
+    {
+      "n": 1,
+      "headline": "A Christmas wave of AI-enabled cyberattacks hits banks, hospitals and airports across Asia, as Singapore raises its threat alert after at least 33 incidents",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 2,
+      "headline": "Gary Marcus closes 2026 calling AI's payoff modest outside math and coding, and urges Congress to act as tech leaders say the quiet parts out loud",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 3,
+      "headline": "Newell Brands CMO Nick Hammitt rewrites the Sharpie and Yankee Candle playbook for AI chatbots' invisible shelf",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 4,
+      "headline": "EY's Yoann Michaux and Brian Smith argue agentic commerce turns customer experience, marketing and brand into growth drivers",
+      "verdict": "OK",
+      "hits": []
+    },
+    {
+      "n": 5,
+      "headline": "Fortune's ten biggest economic stories of 2026: AI bubble odds put at 70 percent, a private credit slump fed by AI fears, and GTA VI as the last pre-AI blockbuster",
+      "verdict": "OK",
+      "hits": []
+    }
+  ]
+}
